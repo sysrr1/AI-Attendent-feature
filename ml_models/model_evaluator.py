@@ -12,7 +12,7 @@ from sklearn.metrics import (
 import matplotlib
 matplotlib.use('Agg')  # Non-interactive backend
 import matplotlib.pyplot as plt
-import seaborn as sns
+# import seaborn as sns (Lazy imported)
 from typing import Dict, List, Tuple
 import json
 import os
@@ -143,6 +143,7 @@ class ModelEvaluator:
             labels = sorted(set(y_true + y_pred))
         
         plt.figure(figsize=(10, 8))
+        import seaborn as sns
         sns.heatmap(cm, annot=True, fmt='d', cmap='Blues', 
                    xticklabels=labels, yticklabels=labels)
         plt.title('Confusion Matrix')

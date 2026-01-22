@@ -19,3 +19,5 @@ secure-smtplib
 tqdm
 requests
 colorama
+seaborn
+matplotlib
